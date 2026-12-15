@@ -1,0 +1,6 @@
+{
+  "name": "Turas Focal",
+  "description": "An Irish-language vocabulary learning adventure and teacher corpus management studio powered by the Irish Word Frequency database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
